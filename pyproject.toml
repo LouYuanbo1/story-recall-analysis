@@ -1,0 +1,44 @@
+[project]
+name = "story-recall-analysis"
+version = "0.1.0"
+description = "Quantitative analysis of repeated story retellings."
+readme = "README.md"
+authors = [
+    { name = "LouYuanbo1", email = "louyuanbo1@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "pymorphy3>=2.0.6",
+    "python-docx>=1.2.0",
+    "pyyaml>=6.0.5",
+    "razdel>=0.5.0",
+    "scipy>=1.18.1",
+    "sentence-transformers>=6.3.0",
+    "statsmodels>=0.15.0",
+    "tabulate>=0.10.0",
+    "torch>=2.14.1",
+    "typer>=0.29.5",
+]
+
+[project.scripts]
+story-recall-analysis = "story_recall_analysis:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu126"

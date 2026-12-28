@@ -1,0 +1,376 @@
+schema_version: 1
+id: loneliness_initiation
+language: ru
+title: "Об одиночестве"
+
+source_paragraphs:
+  - >-
+    В одном из отдаленных африканских племен существовал обычай инициации, после
+    которого юноша становился мужчиной, полноправным членом общины. Заключался
+    обычай в следующем: двое, отец и юный сын, должны были отправиться в джунгли.
+    Юноша должен был провести ночь среди деревьев и диких зверей с крепко
+    завязанными глазами. Повязку на лицо мальчика по традиции должен был надеть
+    отец.
+  - >-
+    И вот, пришло время одного мальчика отправляться в джунгли. Он сильно
+    волновался, потому что дикие звери в этот сезон были особенно голодны. Но
+    ничего поделать было нельзя: отец уже повязал плотный черный платок на глаза
+    мальчика, и тот перестал что-либо видеть. Слух обострился, и юноша отчетливо
+    слышал постоянные шорохи вокруг, мягкие шаги диких животных поблизости. Он
+    боялся, ведь вокруг не было ни души, но мужественно сидел под деревом,
+    выставив вперед копье. Он знал, что только так может стать мужчиной.
+  - >-
+    В волнениях прошла вся ночь, но вскоре юноша почувствовал, как ушла ночная
+    прохлада и солнце стало греть его кожу. Он понял: ночь прошла, теперь можно
+    снимать повязку. Юноша резко сдернул с себя черную ткань и оглянулся по
+    сторонам. Первым, что он увидел, был его отец, сидевший на поваленном дереве
+    неподалеку. Отец, который всю ночь охранял сына от диких зверей.
+
+microplots:
+  - id: mp1
+    scene: sc1
+    order: 1
+    title: "Обычай инициации"
+  - id: mp2
+    scene: sc1
+    order: 2
+    title: "Ночь с завязанными глазами"
+  - id: mp3
+    scene: sc2
+    order: 3
+    title: "Ночное испытание"
+  - id: mp4
+    scene: sc3
+    order: 4
+    title: "Рассвет и освобождение"
+  - id: mp5
+    scene: sc3
+    order: 5
+    title: "Отец-хранитель"
+
+scenes:
+  - id: sc1
+    order: 1
+    title: "Обычай и подготовка"
+    microplots: [mp1, mp2]
+  - id: sc2
+    order: 2
+    title: "Ночь в джунглях"
+    microplots: [mp3]
+  - id: sc3
+    order: 3
+    title: "Утро и раскрытие"
+    microplots: [mp4, mp5]
+
+concepts:
+  tribe_setting:
+    lemmas: [племя, африка]
+    patterns: ["плем", "африк"]
+  rite:
+    lemmas: [обычай, обряд, инициация, традиция, посвящение]
+    patterns: ["обыча", "обряд", "инициац", "традиц", "посвящ"]
+  man_status:
+    lemmas: [мужчина, взрослый, полноправный, член]
+    patterns: ["мужчин", "мужик", "взросл", "полноправн", "член"]
+  becoming:
+    lemmas: [стать, становиться, превращаться, делать, сделать]
+    patterns: ["стать", "станов", "превращ"]
+  father:
+    lemmas: [отец, папа, батя]
+    patterns: ["отц", "пап", "бат"]
+  motion:
+    lemmas: [пойти, идти, отправиться, повести, отвезти, привести, взять, уйти, поехать]
+    patterns: ["пош", "пойд", "отправ", "повел", "повез", "отвел", "приве", "взял", "ушл", "уход", "поех"]
+  jungle:
+    lemmas: [джунгли, лес]
+    patterns: ["джунгл", "лес"]
+  night:
+    lemmas: [ночь]
+    patterns: ["ноч"]
+  morning:
+    lemmas: [утро, рассвет, светать, день]
+    patterns: ["утр", "рассвет", "светат", "день"]
+  warmth:
+    lemmas: [тепло, тёплый, солнце, греть, согреть, прохлада, холод]
+    patterns: ["тепл", "солнц", "гре", "согр", "прохлад", "холод"]
+  blindfold:
+    lemmas: [повязка, платок, ткань, тряпка]
+    patterns:
+      - "повяз"
+      - "платк"
+      - "ткан"
+      - "тряпк"
+      - "повестк"
+      - "завяз\\w*(?:\\s+\\w+){0,3}\\s+глаз"
+      - "закрыт\\w*(?:\\s+\\w+){0,3}\\s+глаз"
+      - "глаз\\w*(?:\\s+\\w+){0,2}\\s+(?:завяз|закрыт)"
+  tie:
+    lemmas: [завязать, повязать, надеть, перевязать, завязывать, повязывать, надевать]
+    patterns: ["завяз", "надел", "надева", "перевяз", "наден"]
+  black:
+    lemmas: [чёрный, черный, тёмный, темный, плотный]
+    patterns: ["черн", "темн", "плотн"]
+  remove:
+    lemmas: [снять, снимать, сорвать, сдернуть, развязать, убрать]
+    patterns: ["сорв", "сдерн", "развяз", "убра"]
+  see:
+    lemmas: [увидеть, видеть, заметить, замечать]
+    patterns: ["увид", "виде", "видит", "вижу", "замет", "замеча"]
+  tree:
+    lemmas: [дерево, бревно, пень]
+    patterns: ["повален", "упавш", "заваливш", "сваливш", "бревн"]
+  spear:
+    lemmas: [копьё, копье]
+    patterns: ["копь"]
+  sit:
+    lemmas: [сидеть, сесть, посидеть, просидеть, высидеть]
+    patterns: ["сид", "просид", "высид"]
+  fear:
+    lemmas: [бояться, волноваться, переживать, тревожиться, страх, страшно, боязнь]
+    patterns: ["боя", "боит", "волнов", "пережив", "тревог", "страш", "страх", "испуг"]
+  animals:
+    lemmas: [зверь, животное, хищник]
+    patterns: ["звер", "животн", "хищник"]
+  danger:
+    lemmas: [голодный, опасный, страшный, злой]
+    patterns: ["голодн", "опасн", "страшн", "зл"]
+  hearing:
+    lemmas: [слух, слышать, слышаться, обостриться]
+    patterns: ["слух", "слыш", "обостр"]
+  sounds:
+    lemmas: [шорох, шаг, звук, крик, шум]
+    patterns: ["шорох", "шаг", "звук", "крик", "шум"]
+  only:
+    lemmas: [только, единственный]
+    patterns: ["только", "единственн"]
+  guard:
+    lemmas: [охранять, защищать, оберегать, караулить, сторожить, наблюдать]
+    patterns: ["охраня", "защищ", "оберег", "караул", "сторож", "наблюд"]
+
+units:
+  - id: u01
+    scene: sc1
+    microplot: mp1
+    order: 1
+    level: core
+    weight: 3
+    title: "В африканском племени существовал обычай инициации"
+    tags: [ritual, setting]
+    source_quote: "В одном из отдаленных африканских племен существовал обычай инициации"
+    required: [tribe_setting, rite]
+    optional: []
+    min_partial: 2
+    allow_adjacent: true
+  - id: u02
+    scene: sc1
+    microplot: mp1
+    order: 2
+    level: background
+    weight: 2
+    title: "После обряда юноша становится мужчиной и полноправным членом общины"
+    tags: [ritual, purpose, family]
+    source_quote: "после которого юноша становился мужчиной, полноправным членом общины"
+    required: [man_status, becoming]
+    optional: []
+    min_partial: 2
+    allow_adjacent: true
+  - id: u03
+    scene: sc1
+    microplot: mp1
+    order: 3
+    level: background
+    weight: 2
+    title: "Отец и сын должны были отправиться в джунгли"
+    tags: [journey, family]
+    source_quote: "двое, отец и юный сын, должны были отправиться в джунгли"
+    required: [father, motion, jungle]
+    optional: []
+    gate: [motion]
+    min_partial: 2
+    allow_adjacent: true
+  - id: u04
+    scene: sc1
+    microplot: mp2
+    order: 4
+    level: core
+    weight: 3
+    title: "Юноша должен был провести ночь в джунглях с завязанными глазами"
+    tags: [night, blindfold, ritual]
+    source_quote: "Юноша должен был провести ночь среди деревьев и диких зверей с крепко завязанными глазами"
+    required: [night, blindfold]
+    optional: [jungle, animals]
+    min_partial: 2
+    allow_adjacent: true
+  - id: u05
+    scene: sc1
+    microplot: mp2
+    order: 5
+    level: core
+    weight: 3
+    title: "Отец завязывает мальчику глаза"
+    tags: [blindfold, family, action]
+    source_quote: "Повязку на лицо мальчика по традиции должен был надеть отец"
+    required: [father, tie, blindfold]
+    optional: [black]
+    gate: [tie]
+    exclude_patterns:
+      - "(?:сам|сама|себе|на себя)\\s+(?:\\w+\\s+){0,4}(?:завяз|повяз|надел|перевяз)"
+      - "(?:завяз|повяз|надел|перевяз)\\w*\\s+(?:\\w+\\s+){0,3}(?:сам|себе|на себя)"
+    exclude_status: 0.5
+    min_partial: 2
+    allow_adjacent: true
+  - id: u14
+    scene: sc1
+    microplot: mp2
+    order: 6
+    level: detail
+    weight: 1
+    title: "Повязка была чёрной или плотной"
+    tags: [blindfold, detail, color]
+    source_quote: "плотный черный платок"
+    required: [blindfold, black]
+    optional: []
+    min_partial: 2
+    allow_adjacent: false
+  - id: u06
+    scene: sc2
+    microplot: mp3
+    order: 7
+    level: detail
+    weight: 1
+    title: "Мальчик волновался: дикие звери в этот сезон были особенно голодны"
+    tags: [danger, emotion, animals]
+    source_quote: "Он сильно волновался, потому что дикие звери в этот сезон были особенно голодны"
+    required: [fear, animals, danger]
+    optional: []
+    gate: [fear]
+    min_partial: 2
+    allow_adjacent: true
+  - id: u07
+    scene: sc2
+    microplot: mp3
+    order: 8
+    level: detail
+    weight: 1
+    title: "Слух обострился; мальчик слышал шорохи и шаги животных"
+    tags: [sensory, hearing, animals]
+    source_quote: "Слух обострился, и юноша отчетливо слышал постоянные шорохи вокруг, мягкие шаги диких животных поблизости"
+    required: [hearing, sounds]
+    optional: [animals]
+    min_partial: 2
+    allow_adjacent: true
+  - id: u08
+    scene: sc2
+    microplot: mp3
+    order: 9
+    level: core
+    weight: 3
+    title: "Мальчик сидел под деревом с копьём"
+    tags: [action, spear, endurance, emotion]
+    source_quote: "но мужественно сидел под деревом, выставив вперед копье"
+    required: [sit, tree, spear]
+    optional: [fear]
+    gate: [sit]
+    exclude_patterns:
+      - "(?:отец|папа|отца|папу|отцом|папой)\\s+(?:\\w+\\s+){0,5}(?:сидел|сидит|сидеть|сидя)"
+      - "(?:сидел|сидит|сидеть|сидя)\\s+(?:его\\s+)?(?:отец|папа|отца|папу|отцом|папой)"
+    min_partial: 2
+    allow_adjacent: true
+  - id: u09
+    scene: sc2
+    microplot: mp3
+    order: 10
+    level: detail
+    weight: 1
+    title: "Он знал, что только так можно стать мужчиной"
+    tags: [purpose, cognition]
+    source_quote: "Он знал, что только так может стать мужчиной"
+    required: [only, man_status]
+    optional: []
+    min_partial: 2
+    allow_adjacent: true
+  - id: u10
+    scene: sc3
+    microplot: mp4
+    order: 11
+    level: background
+    weight: 2
+    title: "Ночь прошла: ушла прохлада, и солнце стало греть кожу"
+    tags: [time, temperature, sensory]
+    source_quote: "В волнениях прошла вся ночь, но вскоре юноша почувствовал, как ушла ночная прохлада и солнце стало греть его кожу"
+    required: [night, morning, warmth]
+    optional: []
+    min_partial: 2
+    allow_adjacent: true
+  - id: u11
+    scene: sc3
+    microplot: mp4
+    order: 12
+    level: core
+    weight: 3
+    title: "Мальчик понял, что можно снять повязку, и снял её"
+    tags: [release, action, vision]
+    source_quote: "Он понял: ночь прошла, теперь можно снимать повязку. Юноша резко сдернул с себя черную ткань"
+    required: [remove, blindfold]
+    optional: []
+    min_partial: 2
+    allow_adjacent: true
+  - id: u12
+    scene: sc3
+    microplot: mp5
+    order: 13
+    level: core
+    weight: 3
+    title: "Первым он увидел отца, сидевшего на поваленном дереве"
+    tags: [vision, family, revelation]
+    source_quote: "Первым, что он увидел, был его отец, сидевший на поваленном дереве неподалеку"
+    required: [see, father, tree]
+    optional: []
+    gate: [father]
+    min_partial: 2
+    allow_adjacent: true
+  - id: u13
+    scene: sc3
+    microplot: mp5
+    order: 14
+    level: core
+    weight: 3
+    title: "Отец всю ночь охранял сына от диких зверей"
+    tags: [guardian, family, protection]
+    source_quote: "Отец, который всю ночь охранял сына от диких зверей"
+    required: [father, guard]
+    optional: [night, animals]
+    min_partial: 2
+    allow_adjacent: true
+
+themes:
+  - id: th_initiation
+    order: 1
+    title: "Обряд и взросление"
+    description: "Обычай инициации, цель стать мужчиной и полноправным членом общины."
+    unit_ids: [u01, u02, u09]
+  - id: th_darkness
+    order: 2
+    title: "Темнота и слепота"
+    description: "Ночь, повязка на глазах, чёрная ткань и потеря зрения."
+    unit_ids: [u04, u05, u14, u11]
+  - id: th_fear
+    order: 3
+    title: "Страх и тревога"
+    description: "Волнение, страх и ожидание опасности."
+    unit_ids: [u06, u07]
+  - id: th_animals
+    order: 4
+    title: "Дикие животные"
+    description: "Голодные звери, их шаги и шорохи вокруг."
+    unit_ids: [u06, u07, u13]
+  - id: th_father
+    order: 5
+    title: "Отец и защита"
+    description: "Присутствие отца, его охрана и защита сына."
+    unit_ids: [u03, u05, u12, u13]
+  - id: th_morning
+    order: 6
+    title: "Утро и освобождение"
+    description: "Утро, тепло, снятие повязки и возвращение зрения."
+    unit_ids: [u10, u11, u12]

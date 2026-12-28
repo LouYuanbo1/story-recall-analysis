@@ -1,0 +1,12 @@
+schema_version: 1
+policy: first_occurrence_in_docx
+
+aliases:
+  - canonical: "ЖНВ"
+    aliases:
+      - "ЯНН"
+    note: >-
+      ЖНВ appears in the transcript body first (Group 2, body paragraph 123).
+      ЯНН appears only later, in the clinical table after the transcript body
+      (after body paragraph 223). Per the first-occurrence rule, ЖНВ is
+      canonical and ЯНН is retained as a clinical-table alias.
